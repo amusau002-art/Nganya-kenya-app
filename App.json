@@ -3,6 +3,7 @@
   "expo": {
     "name": "Nganya Kenya",
     "slug": "nganya-kenya",
+    "owner": "musaumark",
     "version": "1.0.0",
     "sdkVersion": "54.0.0",
     "platforms": [
@@ -21,7 +22,7 @@
     },
     "extra": {
       "eas": {
-        "projectId": "PASTE_YOUR_REAL_EXPO_PROJECT_ID_HERE"
+        "projectId": "be2b3064-3186-4c99-834e-139de9a5e147"
       }
     }
   }
