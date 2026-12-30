@@ -1,13 +1,10 @@
-
 {
   "expo": {
     "name": "Nganya Kenya",
     "slug": "nganya-kenya",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "userInterfaceStyle": "dark",
     "android": {
-      "package": "com.antoh.nganyakenya"
+      "package": "com.nganyakenya.app"
     }
   }
 }
